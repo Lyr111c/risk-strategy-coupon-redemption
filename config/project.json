@@ -1,0 +1,10 @@
+{
+  "project": "tianchi_coupon_redemption",
+  "raw_file": "data/external/tianchi/ccf_offline_stage1_train.csv",
+  "observation_end": "2016-06-30",
+  "observation_end_basis": "项目采用的训练集观察截止日；与本地文件最大消费日期一致，不代表由最大日期证明观察完整性",
+  "label_days": 15,
+  "duplicate_policy": "retain_with_sensitivity_analysis",
+  "seed": 42,
+  "feature_sample_size": 1000
+}

@@ -1,0 +1,19 @@
+{
+  "version": "baseline_v1",
+  "train_receipts": ["2016-02-01", "2016-03-31"],
+  "train_as_of": "2016-04-16",
+  "validation_receipts": ["2016-04-16", "2016-05-15"],
+  "validation_as_of": "2016-06-01",
+  "test_receipts_reserved": ["2016-06-01", "2016-06-15"],
+  "final_test_run": false,
+  "logistic_C": 1.0,
+  "max_iter": 1000,
+  "class_weight": null,
+  "random_seed": 42,
+  "ranking_budget_fraction": 0.1,
+  "ranking_budget_scope": "每日领券记录离线排序，floor(当日记录数*10%)；不是实际触达增益",
+  "threshold_budget_fraction": 0.1,
+  "threshold_budget_scope": "验证期整体命中率不超过10%，不保证未来期或每日容量",
+  "tie_break": "按row_id和固定种子计算无标签稳定哈希",
+  "selection_metric": "validation average precision；只比较预先定义的静态和历史Logistic，平分时选静态模型"
+}

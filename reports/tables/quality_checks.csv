@@ -1,0 +1,17 @@
+check,affected_rows,severity
+invalid_numeric_user_id,0,error
+invalid_numeric_merchant_id,0,error
+invalid_numeric_coupon_id,0,error
+invalid_numeric_distance,0,error
+invalid_date_date_received,0,error
+invalid_date_date_consumed,0,error
+invalid_discount,0,error
+missing_user_or_merchant,0,error
+negative_distance,0,error
+coupon_receipt_mismatch,0,error
+coupon_discount_mismatch,0,error
+consumption_before_receipt,0,error
+date_after_observation_end,0,error
+exact_duplicate_extra_rows,37893,warning
+missing_distance,106003,info
+unclassified_records,0,warning

@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+.cache/
+.ipynb_checkpoints/
+.env
+*.joblib
+*.pkl
+data/external/
+data/processed/
+replay_runs/
+models/
+notes/
+reports/tables/
+reports/data_profile.json
+reports/reproduction_verification.json
+reports/tables/sql_features_verified.csv
