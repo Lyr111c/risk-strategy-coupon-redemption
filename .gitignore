@@ -14,3 +14,11 @@ reports/tables/
 reports/data_profile.json
 reports/reproduction_verification.json
 reports/tables/sql_features_verified.csv
+
+docs/reproduction_guide.md
+docs/项目全过程详解与逐步复现教程.md
+reports/0[1-4]_*.md
+reports/experiment_sample_size.json
+reports/project_acceptance.json
+reports/segmentation_profile.json
+reports/test_run_v1.json
